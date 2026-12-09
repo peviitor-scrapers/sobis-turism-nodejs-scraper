@@ -10,8 +10,8 @@
 | Location | JUD. SIBIU, MUN. SIBIU, CAL. DUMBRĂVII, NR.101 |
 | Website | [https://www.sobisturism.ro](https://www.sobisturism.ro) |
 | Careers | [https://www.sobisturism.ro](https://www.sobisturism.ro) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-08T17:28:54.586Z_
+_Generated: 2026-12-09T19:44:35.904Z_
