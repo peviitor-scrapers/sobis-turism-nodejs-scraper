@@ -10,8 +10,8 @@
 | Location | Sibiu |
 | Website | [https://www.sobisturism.ro](https://www.sobisturism.ro) |
 | Careers | [https://www.sobisturism.ro](https://www.sobisturism.ro) |
-| Last Scraped | 2026-12-18 |
+| Last Scraped | 2026-12-19 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-18T11:48:42.754Z_
+_Generated: 2026-12-19T11:15:56.024Z_
