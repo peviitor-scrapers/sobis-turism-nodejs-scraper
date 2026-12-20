@@ -1,4 +1,4 @@
-# SC TRANSILVANIA HOLIDAY TRAVELS SRL
+# TRANSILVANIA HOLIDAY TRAVELS SRL
 
 ## Company Info
 
@@ -7,11 +7,11 @@
 | CIF | 794572 |
 | Brand | SOBIS |
 | Status | activ |
-| Location | Sibiu |
+| Location | JUD. SIBIU, MUN. SIBIU, CAL. DUMBRĂVII, NR.101 |
 | Website | [https://www.sobisturism.ro](https://www.sobisturism.ro) |
 | Careers | [https://www.sobisturism.ro](https://www.sobisturism.ro) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
 ## Current Job Listings (0)
 
-_Generated: 2026-12-19T11:15:56.024Z_
+_Generated: 2026-12-20T11:25:22.992Z_
